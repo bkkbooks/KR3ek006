@@ -1,0 +1,210 @@
+canonical_identifier: bkk:krp/KR3ek006/v1
+canonical_location: https://kanripo.org/bkk/KR3ek006/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+metadata:
+  title: 外科集驗方
+  identifiers:
+    krp: KR3ek006
+  tags:
+    kr-categories: KR3ek
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ek006.xml
+  edition:
+    short: bkk
+assets:
+  parts:
+  - {seq: 0, filename: KR3ek006_000.yaml, hash: 'sha256:c2836ae59fcef0aa6d27fd996d6e3c59bf75a73064ef55b68818c26c58c03a26'}
+  - {seq: 1, filename: KR3ek006_001.yaml, hash: 'sha256:ab767e471147ab6f2a5a07f4071c141010fa186fb3413430b6198be13a045b5b'}
+  - {seq: 3, filename: KR3ek006_003.yaml, hash: 'sha256:f804bd786f1f3e8b22b32bc7f9f94b1677aefedee199b9b78333bf0cd678a6d9'}
+  markers:
+  - {seq: 1, role: markers, filename: assets/KR3ek006_001.markers.yaml, hash: 'sha256:0226f2c34eaa1426ba63d8494376e86acae29cefccf659d6d200e0f5beeb5a6e'}
+  - {seq: 3, role: markers, filename: assets/KR3ek006_003.markers.yaml, hash: 'sha256:e8ed1d1a942dab072c1ed52aba0e9eb493ea8cb789ddf7b28e829b28f7244904'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ek006_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 488
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ek006_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 20150
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ek006_jc_001-d3d2
+    span:
+    - body
+    - 2
+    - 854
+  label: 瘡科總論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek006_jc_001-d3d3
+    span:
+    - body
+    - 854
+    - 13249
+  label: 五發癰疽論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek006_jc_001-d3.d3d4
+    span:
+    - body
+    - 1330
+    - 13249
+  label: 五發癰疽通治方
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek006_jc_001-d3d4
+    span:
+    - body
+    - 13249
+    - 16981
+  label: 疔瘡論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek006_jc_001-d3d5
+    span:
+    - body
+    - 16981
+    - 20150
+  label: 瘰癧論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 14835
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d2
+    span:
+    - body
+    - 2
+    - 2133
+  label: 腸癰痔瘻論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d3
+    span:
+    - body
+    - 2133
+    - 3090
+  label: 乳癰論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d4
+    span:
+    - body
+    - 3090
+    - 4184
+  label: 肺癰論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d5
+    span:
+    - body
+    - 4184
+    - 5538
+  label: 諸疳瘡論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d6
+    span:
+    - body
+    - 5538
+    - 6629
+  label: 附骨疽論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d7
+    span:
+    - body
+    - 6629
+    - 10562
+  label: 諸瘡論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d8
+    span:
+    - body
+    - 10562
+    - 12351
+  label: 疥癬論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d9
+    span:
+    - body
+    - 12351
+    - 13219
+  label: 癭瘤論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d10
+    span:
+    - body
+    - 13219
+    - 14171
+  label: 臁瘡論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d11
+    span:
+    - body
+    - 14171
+    - 14835
+  label: 便毒論
+  type: section
+  level: 2
+hash: sha256:efce91b5b47b8e42359306ad7a57363bc269ba546a12182e02e48f351f511422
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e

@@ -1,0 +1,208 @@
+canonical_identifier: bkk:krp/KR3ek006/jc/v1
+canonical_location: https://kanripo.org/bkk/KR3ek006/jc/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 外科集驗方
+  identifiers:
+    krp: KR3ek006
+  tags:
+    kr-categories: KR3ek
+    tls-dates: dat04250
+  source:
+    repository: tls-texts
+    path: data/tls/KR3ek006.xml
+  edition:
+    short: jc
+assets:
+  parts:
+  - {seq: 0, filename: KR3ek006_000-jc.yaml, hash: 'sha256:c2836ae59fcef0aa6d27fd996d6e3c59bf75a73064ef55b68818c26c58c03a26'}
+  - {seq: 1, filename: KR3ek006_001-jc.yaml, hash: 'sha256:d5da37a7f3fc8a6d8498574822ef70a58e8d340d258541b41dfc2325d498219f'}
+  - {seq: 3, filename: KR3ek006_003-jc.yaml, hash: 'sha256:ffe460b5617a390d7b1266596a91b951def65aafc5ffdcfc7cd167e30aa18819'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR3ek006_000-jc.markers.yaml, hash: 'sha256:3342c2198af01ec2762f4fea720760ffdf9560c97e1561ee774772a149381fb9'}
+  - {seq: 1, role: markers, filename: assets/KR3ek006_001-jc.markers.yaml, hash: 'sha256:fd9d917a719fe3174b75ee84be2f1d4266ff7ed57db2054e8b61f4c8591d9a81'}
+  - {seq: 3, role: markers, filename: assets/KR3ek006_003-jc.markers.yaml, hash: 'sha256:36fd0f7a0f50f8cc142f89f073214fd9ef8c9ae571607d2f42092c2fbb9fac70'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR3ek006_jc_000-d2.h1s1
+    span:
+    - front
+    - 0
+    - 488
+  label: 序
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ek006_jc_001-d3.h1s1
+    span:
+    - body
+    - 0
+    - 20150
+  label: 卷上
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR3ek006_jc_001-d3d2
+    span:
+    - body
+    - 2
+    - 854
+  label: 瘡科總論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek006_jc_001-d3d3
+    span:
+    - body
+    - 854
+    - 13249
+  label: 五發癰疽論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek006_jc_001-d3.d3d4
+    span:
+    - body
+    - 1330
+    - 13249
+  label: 五發癰疽通治方
+  type: section
+  level: 3
+- ref:
+    seq: 1
+    marker_id: KR3ek006_jc_001-d3d4
+    span:
+    - body
+    - 13249
+    - 16981
+  label: 疔瘡論
+  type: section
+  level: 2
+- ref:
+    seq: 1
+    marker_id: KR3ek006_jc_001-d3d5
+    span:
+    - body
+    - 16981
+    - 20150
+  label: 瘰癧論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4.h1s1
+    span:
+    - body
+    - 0
+    - 14835
+  label: 卷下
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d2
+    span:
+    - body
+    - 2
+    - 2133
+  label: 腸癰痔瘻論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d3
+    span:
+    - body
+    - 2133
+    - 3090
+  label: 乳癰論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d4
+    span:
+    - body
+    - 3090
+    - 4184
+  label: 肺癰論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d5
+    span:
+    - body
+    - 4184
+    - 5538
+  label: 諸疳瘡論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d6
+    span:
+    - body
+    - 5538
+    - 6629
+  label: 附骨疽論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d7
+    span:
+    - body
+    - 6629
+    - 10562
+  label: 諸瘡論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d8
+    span:
+    - body
+    - 10562
+    - 12351
+  label: 疥癬論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d9
+    span:
+    - body
+    - 12351
+    - 13219
+  label: 癭瘤論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d10
+    span:
+    - body
+    - 13219
+    - 14171
+  label: 臁瘡論
+  type: section
+  level: 2
+- ref:
+    seq: 3
+    marker_id: KR3ek006_jc_003-d4d11
+    span:
+    - body
+    - 14171
+    - 14835
+  label: 便毒論
+  type: section
+  level: 2
+hash: sha256:40b81676e7eb1db436bbeb9e906e1dc0b756f3b3417a966e9f352ea4541346a6
