@@ -22,8 +22,8 @@ assets:
   - {seq: 3, filename: KR3ek006_003-jc.yaml, hash: 'sha256:ffe460b5617a390d7b1266596a91b951def65aafc5ffdcfc7cd167e30aa18819'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR3ek006_000-jc.markers.yaml, hash: 'sha256:3342c2198af01ec2762f4fea720760ffdf9560c97e1561ee774772a149381fb9'}
-  - {seq: 1, role: markers, filename: assets/KR3ek006_001-jc.markers.yaml, hash: 'sha256:fd9d917a719fe3174b75ee84be2f1d4266ff7ed57db2054e8b61f4c8591d9a81'}
-  - {seq: 3, role: markers, filename: assets/KR3ek006_003-jc.markers.yaml, hash: 'sha256:36fd0f7a0f50f8cc142f89f073214fd9ef8c9ae571607d2f42092c2fbb9fac70'}
+  - {seq: 1, role: markers, filename: assets/KR3ek006_001-jc.markers.yaml, hash: 'sha256:076ffba26806a40e8a59993d2d1759bfac7e03765c36d31139a8803bb7ac3b23'}
+  - {seq: 3, role: markers, filename: assets/KR3ek006_003-jc.markers.yaml, hash: 'sha256:b5623a87d518cd0229100838d3ee664ddbbad8eb2633a4b75f7fc54059ff6778'}
 table_of_contents:
 - ref:
     seq: 0
@@ -205,4 +205,4 @@ table_of_contents:
   label: 便毒論
   type: section
   level: 2
-hash: sha256:40b81676e7eb1db436bbeb9e906e1dc0b756f3b3417a966e9f352ea4541346a6
+hash: sha256:a43f300dc6dc09b0877e583c05d69bf186f926396ccf5cdd03080c9d73e47e2c
